@@ -100,8 +100,4 @@ GitHub: https://github.com/ParvPatel01/DMDD_GRP_19_WholesaleManagementSystem
 
 ---
 
-### Resume
-> Download my resume
-https://drive.google.com/file/d/1TEOG7Y1JgCqeTwZDahVE_a0-wesjqAfb/view?usp=sharing
-
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=120&section=footer" alt="footer"/>
